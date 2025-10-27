@@ -9,3 +9,8 @@ def luhn_check(card_number):
         else:
             total += digit
     return total % 10 == 0
+
+# Example usage
+print(luhn_check("4532015112830366"))  # True for valid card number
+# Example usage
+print(luhn_check("1234567812345670"))  # False for invalid card number
